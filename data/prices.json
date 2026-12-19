@@ -2,8 +2,8 @@
   "offers": {
     "https://booking.thegemmacwb.com/en/properties/6557b6747c64d0003c7e532e?minOccupancy=14&checkIn=2027-05-31&checkOut=2027-06-05&adults=14": 14841.42,
     "https://booking.thegemmacwb.com/en/properties/6557b6747c64d0003c7e532e?minOccupancy=14&checkIn=2027-06-07&checkOut=2027-06-12&adults=14": 16021.14,
-    "https://sunnyorangestays.com/properties/casa-del-mar/?ci=2027-06-07&co=2027-06-12": 6690.14,
-    "https://sunnyorangestays.com/properties/island-time/?ci=2027-06-07&co=2027-06-12": 8421.68,
+    "https://sunnyorangestays.com/properties/casa-del-mar/?ci=2027-06-07&co=2027-06-12": 553.7,
+    "https://sunnyorangestays.com/properties/island-time/?ci=2027-06-07&co=2027-06-12": 694.0,
     "https://www.airbnb.com/rooms/1005043652152471558?adults=8&check_in=2027-05-31&check_out=2027-06-05&guests=6&search_mode=regular_search&amenities%5B%5D=5&amenities%5B%5D=9&amenities%5B%5D=8&amenities%5B%5D=4&amenities%5B%5D=33&amenities%5B%5D=34&amenities%5B%5D=58&photo_id=1762819634&source_impression_id=p3_1791151807_P3IH1jWqutQjd73B&previous_page_section_name=1001&federated_search_id=eac38a16-67bf-4228-9c15-5f42a9d9928c": 6510.0,
     "https://www.airbnb.com/rooms/1131137832485760959?adults=8&check_in=2027-05-31&check_out=2027-06-05&guests=6&search_mode=regular_search&amenities%5B%5D=7&amenities%5B%5D=5&amenities%5B%5D=9&amenities%5B%5D=34&amenities%5B%5D=33&amenities%5B%5D=8&amenities%5B%5D=4&photo_id=1879873769&source_impression_id=p3_1791146170_P3tS0eRHk2st-j2e&previous_page_section_name=1001&federated_search_id=e57d2909-f8f8-4cd0-8914-5fc42c16347c": 15005.0,
     "https://www.airbnb.com/rooms/1131137832485760959?adults=8&check_in=2027-06-07&check_out=2027-06-12&guests=6&search_mode=regular_search&amenities%5B%5D=7&amenities%5B%5D=5&amenities%5B%5D=9&amenities%5B%5D=34&amenities%5B%5D=33&amenities%5B%5D=8&amenities%5B%5D=4&photo_id=1879873769&source_impression_id=p3_1791146258_P3W7t64CqcCfQYEl&previous_page_section_name=1001&federated_search_id=cad76316-5ad8-402a-bce2-bba466d0416e": 16206.0,
@@ -90,12 +90,12 @@
       "unavailable": 0
     },
     "www.whimstay.com": {
-      "blocked": 4,
+      "blocked": 3,
       "checked": 4,
       "ok": 0,
       "other_failed": 0,
-      "unavailable": 0
+      "unavailable": 1
     }
   },
-  "updated": "2026-12-19T16:20:06Z"
+  "updated": "2026-12-19T20:46:17Z"
 }
