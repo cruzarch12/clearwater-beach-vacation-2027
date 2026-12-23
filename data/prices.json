@@ -2,7 +2,7 @@
   "offers": {
     "https://booking.thegemmacwb.com/en/properties/6557b6747c64d0003c7e532e?minOccupancy=14&checkIn=2027-05-31&checkOut=2027-06-05&adults=14": 14819.95,
     "https://booking.thegemmacwb.com/en/properties/6557b6747c64d0003c7e532e?minOccupancy=14&checkIn=2027-06-07&checkOut=2027-06-12&adults=14": 15968.03,
-    "https://sunnyorangestays.com/properties/casa-del-mar/?ci=2027-06-07&co=2027-06-12": 6569.45,
+    "https://sunnyorangestays.com/properties/casa-del-mar/?ci=2027-06-07&co=2027-06-12": 542.7,
     "https://sunnyorangestays.com/properties/island-time/?ci=2027-06-07&co=2027-06-12": 677.0,
     "https://sunnyorangestays.com/properties/summer-breeze/?ci=2027-06-07&co=2027-06-12": 8424.27,
     "https://www.airbnb.com/rooms/1005043652152471558?adults=8&check_in=2027-05-31&check_out=2027-06-05&guests=6&search_mode=regular_search&amenities%5B%5D=5&amenities%5B%5D=9&amenities%5B%5D=8&amenities%5B%5D=4&amenities%5B%5D=33&amenities%5B%5D=34&amenities%5B%5D=58&photo_id=1762819634&source_impression_id=p3_1791151807_P3IH1jWqutQjd73B&previous_page_section_name=1001&federated_search_id=eac38a16-67bf-4228-9c15-5f42a9d9928c": 6327.0,
@@ -16,8 +16,8 @@
     "https://www.airbnb.com/rooms/20813370?adults=8&check_in=2027-06-07&check_out=2027-06-12&search_mode=regular_search&amenities%5B%5D=58&amenities%5B%5D=33&amenities%5B%5D=34&amenities%5B%5D=9&amenities%5B%5D=5&amenities%5B%5D=4&amenities%5B%5D=8&amenities%5B%5D=7&photo_id=369091920&source_impression_id=p3_1791056338_P3wsKyYYtCZhEfOr&previous_page_section_name=1001&federated_search_id=54377898-c351-49bc-b4b0-323cc23e1fca": 5707.0,
     "https://www.airbnb.com/rooms/49227396?check_in=2027-05-31&check_out=2027-06-05": 9110.0,
     "https://www.airbnb.com/rooms/49227396?check_in=2027-06-07&check_out=2027-06-12": 9884.0,
-    "https://www.airbnb.com/rooms/52600497?adults=8&check_in=2027-05-31&check_out=2027-06-05&guests=6&search_mode=regular_search&amenities%5B%5D=7&amenities%5B%5D=5&amenities%5B%5D=9&amenities%5B%5D=34&amenities%5B%5D=33&amenities%5B%5D=8&amenities%5B%5D=4&photo_id=1811854569&source_impression_id=p3_1791146713_P3nq4q3Es8e8wfRC&previous_page_section_name=1001&federated_search_id=5312b0c6-4312-4e81-b984-76e8a64dc1a0": 4920.0,
-    "https://www.airbnb.com/rooms/52600497?adults=8&check_in=2027-06-07&check_out=2027-06-12&guests=6&search_mode=regular_search&amenities%5B%5D=7&amenities%5B%5D=5&amenities%5B%5D=9&amenities%5B%5D=34&amenities%5B%5D=33&amenities%5B%5D=8&amenities%5B%5D=4&photo_id=1811854569&source_impression_id=p3_1791146587_P3M90CuHyOOqqSeW&previous_page_section_name=1001&federated_search_id=dd43953a-b874-4b25-855e-7aa2b3f32204": 5126.0
+    "https://www.airbnb.com/rooms/52600497?adults=8&check_in=2027-05-31&check_out=2027-06-05&guests=6&search_mode=regular_search&amenities%5B%5D=7&amenities%5B%5D=5&amenities%5B%5D=9&amenities%5B%5D=34&amenities%5B%5D=33&amenities%5B%5D=8&amenities%5B%5D=4&photo_id=1811854569&source_impression_id=p3_1791146713_P3nq4q3Es8e8wfRC&previous_page_section_name=1001&federated_search_id=5312b0c6-4312-4e81-b984-76e8a64dc1a0": 3913.0,
+    "https://www.airbnb.com/rooms/52600497?adults=8&check_in=2027-06-07&check_out=2027-06-12&guests=6&search_mode=regular_search&amenities%5B%5D=7&amenities%5B%5D=5&amenities%5B%5D=9&amenities%5B%5D=34&amenities%5B%5D=33&amenities%5B%5D=8&amenities%5B%5D=4&photo_id=1811854569&source_impression_id=p3_1791146587_P3M90CuHyOOqqSeW&previous_page_section_name=1001&federated_search_id=dd43953a-b874-4b25-855e-7aa2b3f32204": 4084.0
   },
   "platform_status": {
     "booking.hospitable.com": {
@@ -91,12 +91,12 @@
       "unavailable": 0
     },
     "www.whimstay.com": {
-      "blocked": 3,
+      "blocked": 4,
       "checked": 4,
       "ok": 0,
       "other_failed": 0,
-      "unavailable": 1
+      "unavailable": 0
     }
   },
-  "updated": "2026-12-22T18:34:33Z"
+  "updated": "2026-12-23T00:56:15Z"
 }
