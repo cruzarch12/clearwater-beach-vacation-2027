@@ -51,8 +51,8 @@
       "blocked": 0,
       "checked": 6,
       "ok": 3,
-      "other_failed": 0,
-      "unavailable": 3
+      "other_failed": 1,
+      "unavailable": 2
     },
     "thedream.directstays.com": {
       "blocked": 0,
@@ -90,12 +90,12 @@
       "unavailable": 0
     },
     "www.whimstay.com": {
-      "blocked": 3,
+      "blocked": 4,
       "checked": 4,
       "ok": 0,
       "other_failed": 0,
-      "unavailable": 1
+      "unavailable": 0
     }
   },
-  "updated": "2026-12-27T12:26:14Z"
+  "updated": "2026-12-27T19:21:47Z"
 }
